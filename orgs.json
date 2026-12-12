@@ -1,0 +1,6 @@
+[
+  { "id": "personal", "name": "Personal", "kind": "personal", "notes": "Personal projects and assets." },
+  { "id": "hubton", "name": "Hubton", "kind": "work", "account": "farishubton", "notes": "Employer (Hubton) work projects." },
+  { "id": "xowlsmith", "name": "Xowlsmith", "kind": "external", "notes": "Xowlsmith-related projects (xs)." },
+  { "id": "fhl", "name": "Faris Han Labs", "kind": "labs", "notes": "Faris Han Labs (FHL) projects." }
+]
